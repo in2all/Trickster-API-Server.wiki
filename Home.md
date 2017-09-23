@@ -1,3 +1,3 @@
 # Trickster API Server Wiki
 ## Разделы.
-- Аутентификация
+- [Аутентификация](https://github.com/flurescein/Trickster-API-Server/wiki/Authentication)
