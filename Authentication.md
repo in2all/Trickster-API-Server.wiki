@@ -18,9 +18,6 @@
             "client_id": "Some string",
             "client_secret": "Some secret string",
             "redirect_uri": "https://someuri.com"
-        },
-        {
-            // Another app info...
         }
     ]
 } 
