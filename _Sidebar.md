@@ -1,0 +1,2 @@
+# [Представление данных](https://github.com/flurescein/Trickster-API-Server/wiki/Представление-данных)
+## [Платформа](https://github.com/flurescein/Trickster-API-Server/wiki/Представление-данных#Платформа)
