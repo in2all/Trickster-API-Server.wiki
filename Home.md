@@ -1,3 +1,3 @@
 - [Аутентификация](https://github.com/flurescein/Trickster-API-Server/wiki/Аутентификация)
 - [Представление данных](https://github.com/flurescein/Trickster-API-Server/wiki/Представление-данных)
-- [API](https://github.com/flurescein/Trickster-API-Server/wiki/API)
+- [API](https://github.com/in2all/Trickster-API-Server/wiki/API)
